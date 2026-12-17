@@ -37,6 +37,7 @@
 #### AI & LLMs
 <img src="https://img.shields.io/badge/ANTIGRAVITY%20IDE-blue?style=for-the-badge&logo=google&logoColor=white" height="28">
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" height="28">
+<img src="https://img.shields.io/badge/GitHub%20Copilot-6E40C9?style=for-the-badge&logo=githubcopilot&logoColor=white" height="28">
 
 #### Other
 <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="28">
